@@ -1,0 +1,23 @@
+canonical_identifier: bkk:krp/KR4b0015/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部二
+  hash: sha256:12d8190cadcf5eac3a9a3b81ae053c873dee29480bf15c1526bdc2f7417fab40
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4b0015_WYG_000-1a, image: WYG1063/WYG1063-0713a.png}
+body:
+  text: 江文通集别集類一梁提要臣等謹案江文通集四卷梁江淹撰淹字文通濟陽考城人仕齊至冠軍將軍吏部尚書入梁為金紫光祿大夫封醴陵侯諡曰獻事迹具梁書本傳淹自序傳稱自少及長未嘗著書惟集十卷考傳中所序官階止于中書侍郎核以史傳正當建元之初則永明以後所作尚不在其內今舊本散佚行于世者惟歙縣汪士賢太倉張溥二本此本乃乾隆戊寅淹鄉人梁賓以汪本張本參核異同又益以睢州湯斌家鈔本參互成編汪本闕知已賦一篇井賦四語銅劒讃一篇詠美人春遊一篇征怨一篇張本闕為蕭某拜太傅揚州牧表一篇此皆補完他如待罪江南思北歸賦張本無題首四字尚書符張本題下闕夾注起都官軍局符蘭臺八字為蕭某重讓揚州表中任鈞符負圖之重句張本脫符字為蕭某讓太傅相國十郡九錫表首張本無備九錫之禮五字上建平王書末汪本脫此心既照死且不朽八字亦均校正其餘字句皆備録異同若雜擬詩序中芳草寧共氣句此本訛氣為棄之類小小疏舛間或不免然終較他本為善也乾隆四十三年三月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:939263800fe6d86da327306671bb8407bb0cbbd7f43d1c8af0529a292a6b841b
+metadata:
+  title: 江文通集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-30 11:48:20.456566'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4b0015/KR4b0015_000.txt
+  image_base_urls:
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+hash: sha256:4f638665d7d90a8fbd9678d4d9378319135cee453c4e62f62fb1886a4b1554a1
