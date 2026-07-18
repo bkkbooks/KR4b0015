@@ -25,11 +25,11 @@ assets:
   - {seq: 3, filename: KR4b0015_003-WYG.yaml, hash: 'sha256:a9c0f916218666cb74debcc3dab2e67935ce3067dc98c1ddc44d005b404602d6'}
   - {seq: 4, filename: KR4b0015_004-WYG.yaml, hash: 'sha256:e14e04105391e3b7318cbd9e898ccbc22aaadeb0d107850bc12abc8d5be07c50'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4b0015_000-WYG.markers.yaml, hash: 'sha256:3840bf64ec46a02397c064214a5c0271be9c17136f3e8dc213e503044b9af154'}
-  - {seq: 1, role: markers, filename: assets/KR4b0015_001-WYG.markers.yaml, hash: 'sha256:f190bd470fc508ca6ca52b4eefcecda41d3ac4c920f5d4482b14d1926ea1c778'}
-  - {seq: 2, role: markers, filename: assets/KR4b0015_002-WYG.markers.yaml, hash: 'sha256:8f1a3738772fc94fac9df99a90f6186ef183c90d4cabe485db1307c94b82e4f4'}
-  - {seq: 3, role: markers, filename: assets/KR4b0015_003-WYG.markers.yaml, hash: 'sha256:620319ea94e758223ea9c8de83da6ee9e08ab4a9e0914e27ca0b61b07a588e54'}
-  - {seq: 4, role: markers, filename: assets/KR4b0015_004-WYG.markers.yaml, hash: 'sha256:56e41ce8788e07feb7fca1d07b695c55539bc881ef1498fab215c0d8ea4e78a4'}
+  - {seq: 0, role: markers, filename: assets/KR4b0015_000-WYG.markers.yaml, hash: 'sha256:091de495ff5f52e94a06e2b2381afed170d6590cbe27f6700e8d3c1f47876b43'}
+  - {seq: 1, role: markers, filename: assets/KR4b0015_001-WYG.markers.yaml, hash: 'sha256:1127cc28c4e6203547bfe72435f5383e3c70946c5aaef7a71c486f9b634f2a7f'}
+  - {seq: 2, role: markers, filename: assets/KR4b0015_002-WYG.markers.yaml, hash: 'sha256:74c6c4e924c657d0d8cc5f8d35f9a20706bcaa8218228bde6d439a96be3d99cc'}
+  - {seq: 3, role: markers, filename: assets/KR4b0015_003-WYG.markers.yaml, hash: 'sha256:4ea884bc49fe2d7547a20bf4eed01a783f86afd1e32f93f9159afe464ef1dad1'}
+  - {seq: 4, role: markers, filename: assets/KR4b0015_004-WYG.markers.yaml, hash: 'sha256:fa1489c8bdca7df0d2225a8518cc270e5200f9b3fb6d53aed78f4f988dd4db94'}
 table_of_contents:
 - ref:
     seq: 0
@@ -81,4 +81,4 @@ table_of_contents:
   label: 卷四
   type: section
   level: 1
-hash: sha256:47a2a1ad9b9e190eb331cc3b9d9ac0b26881f03165caff2e5522c819d6804272
+hash: sha256:32713a92c2475da8b1a2b5a259040a07d67860282d82ce25996cd198fbc3509e
